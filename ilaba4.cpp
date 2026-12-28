@@ -115,7 +115,7 @@ int main() {
     ofstream fout;
 
     try {
-        cout << "Enter interval (a, b): ";
+        cout << "Lab 4 (Variant 4) - Enter interval (a, b): ";
         cin >> a >> b;
         checkValidInput();
 
